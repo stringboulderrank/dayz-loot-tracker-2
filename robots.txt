@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stringboulderrank.github.io/dayz-loot-tracker-2/sitemap.xml
